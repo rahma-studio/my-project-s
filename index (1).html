@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">Rahma Boutique | Luxury Fashion & Beauty in Laghouat</title>
+    <meta name="description"
+        content="Discover Rahma Boutique — an exclusive destination for luxury women's fashion, curated beauty, and bespoke style in Laghouat, Algeria.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Rahma Boutique">
+    <meta property="og:description" content="Where elegance meets heritage. Luxury fashion & beauty in Laghouat.">
+    <meta property="og:type" content="website">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "Rahma Boutique",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Laghouat",
+        "addressCountry": "DZ"
+      },
+      "openingHours": "Mo-Su 10:00-22:00"
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=Cairo:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="logo">
+                <span class="logo-main" data-i18n="brand_name">Rahma</span>
+                <span class="logo-sub" data-i18n="brand_sub">Boutique</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#story" data-i18n="nav_story">Our Story</a>
+                <a href="#collections" data-i18n="nav_collections">Collections</a>
+                <a href="#lookbook" data-i18n="nav_lookbook">Lookbook</a>
+                <a href="#testimonials" data-i18n="nav_testimonials">Testimonials</a>
+                <a href="#visit" data-i18n="nav_visit">Visit</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="lang-btn" id="langToggleBtn" aria-label="Toggle Language">
+                    <span class="lang-en active">EN</span><span class="divider">|</span><span class="lang-ar">عربي</span>
+                </button>
+                <button class="cart-nav-btn" id="cartNavBtn" aria-label="Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <a href="#visit" class="btn btn-primary nav-cta" data-i18n="nav_cta">Discover</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="container hero-content">
+            <div class="hero-badge fade-in" data-i18n="hero_badge">Laghouat's Premier Boutique</div>
+            <h1 class="hero-title">
+                <span class="line-1 reveal-text" data-i18n="hero_line1">Where Elegance</span>
+                <span class="line-2 reveal-text delay-2" data-i18n="hero_line2">Meets <em class="gold-italic" data-i18n="hero_line2_em">Heritage</em></span>
+            </h1>
+            <p class="hero-subtitle fade-in delay-3" data-i18n="hero_subtitle">
+                Curated luxury fashion &amp; beauty — exclusively for the discerning woman
+            </p>
+            <div class="hero-ctas fade-in-up delay-4">
+                <a href="#collections" class="btn btn-primary">
+                    <span data-i18n="btn_explore">Explore Collections</span>
+                    <i class="fa-solid fa-arrow-right rtl-flip"></i>
+                </a>
+                <a href="#story" class="btn btn-ghost" data-i18n="btn_story">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-cue fade-in delay-4">
+            <span data-i18n="scroll_cue">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Brand Strip -->
+    <div class="brand-strip">
+        <div class="strip-inner">
+            <span>✦ Haute Couture</span>
+            <span>✦ Luxury Beauty</span>
+            <span>✦ Bespoke Styling</span>
+            <span>✦ Personal Shopping</span>
+            <span>✦ Exclusive Collections</span>
+            <span>✦ Haute Couture</span>
+            <span>✦ Luxury Beauty</span>
+            <span>✦ Bespoke Styling</span>
+            <span>✦ Personal Shopping</span>
+            <span>✦ Exclusive Collections</span>
+        </div>
+    </div>
+
+    <!-- Story Section -->
+    <section class="section story-section" id="story">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-images scroll-reveal left">
+                    <div class="img-stack">
+                        <div class="img-main">
+                            <img
+                                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=800"
+                                alt="Luxury Fashion">
+                        </div>
+                        <div class="img-accent">
+                            <img
+                                src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=500"
+                                alt="Fashion Detail">
+                            <div class="accent-badge">
+                                <i class="fa-solid fa-star"></i>
+                                <span data-i18n="badge_est">Est. 2018</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-text scroll-reveal right">
+                    <div class="section-eyebrow" data-i18n="eyebrow_story">Our Story</div>
+                    <h2 class="section-title">
+                        <span data-i18n="story_title_1">A Legacy of</span><br>
+                        <span class="gold-text" data-i18n="story_title_2">Refined Taste</span>
+                    </h2>
+                    <p class="lead-text" data-i18n="story_lead">
+                        Born in the heart of Laghouat, Rahma Boutique was founded on a single vision — to bring world-class fashion within reach of the Algerian woman who demands more.
+                    </p>
+                    <p data-i18n="story_body">
+                        We curate each piece with intention: from the finest European Haute Couture to artisanal North African craftsmanship. Every collection tells a story of culture, femininity, and timeless grace.
+                    </p>
+                    <div class="stats-row">
+                        <div class="stat">
+                            <span class="stat-num">7<sup>+</sup></span>
+                            <span class="stat-label" data-i18n="stat_years">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">200<sup>+</sup></span>
+                            <span class="stat-label" data-i18n="stat_clients">Loyal Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">50<sup>+</sup></span>
+                            <span class="stat-label" data-i18n="stat_brands">Curated Brands</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="section collections-section" id="collections">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal fade-in-up">
+                <div class="section-eyebrow" data-i18n="eyebrow_collections">What We Offer</div>
+                <h2 class="section-title">
+                    <span data-i18n="col_title_1">Our</span>
+                    <span class="gold-text" data-i18n="col_title_2"> Collections</span>
+                </h2>
+                <p data-i18n="col_subtitle">An artfully curated selection spanning fashion, beauty, and lifestyle — chosen to elevate every dimension of a woman's world.</p>
+            </div>
+
+            <div class="collections-grid">
+                <!-- Fashion -->
+                <div class="col-card scroll-reveal fade-in-up delay-1">
+                    <div class="col-card-inner">
+                        <div class="col-card-front">
+                            <div class="col-icon"><i class="fa-solid fa-shirt"></i></div>
+                            <h3 data-i18n="col_fashion_title">Haute Couture</h3>
+                            <p data-i18n="col_fashion_desc">Exclusive runway-inspired pieces from Europe's finest ateliers.</p>
+                        </div>
+                        <div class="col-card-back">
+                            <h3 data-i18n="col_fashion_title">Haute Couture</h3>
+                            <ul>
+                                <li>Evening Gowns</li>
+                                <li>Designer Abayas</li>
+                                <li>Seasonal Pret-à-Porter</li>
+                                <li>Accessories</li>
+                            </ul>
+                            <a href="#visit" class="btn-link" data-i18n="btn_discover">Discover →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beauty -->
+                <div class="col-card scroll-reveal fade-in-up delay-2">
+                    <div class="col-card-inner">
+                        <div class="col-card-front">
+                            <div class="col-icon"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+                            <h3 data-i18n="col_beauty_title">Luxury Beauty</h3>
+                            <p data-i18n="col_beauty_desc">Prestige cosmetics, skincare, and world-renowned fragrances.</p>
+                        </div>
+                        <div class="col-card-back">
+                            <h3 data-i18n="col_beauty_title">Luxury Beauty</h3>
+                            <ul>
+                                <li>Premium Skincare</li>
+                                <li>Perfumes & Oud</li>
+                                <li>Makeup Collections</li>
+                                <li>Wellness Rituals</li>
+                            </ul>
+                            <a href="#visit" class="btn-link" data-i18n="btn_discover">Discover →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lifestyle -->
+                <div class="col-card scroll-reveal fade-in-up delay-3">
+                    <div class="col-card-inner">
+                        <div class="col-card-front">
+                            <div class="col-icon"><i class="fa-solid fa-gem"></i></div>
+                            <h3 data-i18n="col_lifestyle_title">Accessories & Jewels</h3>
+                            <p data-i18n="col_lifestyle_desc">Fine jewellery, handbags, and curated lifestyle pieces.</p>
+                        </div>
+                        <div class="col-card-back">
+                            <h3 data-i18n="col_lifestyle_title">Accessories & Jewels</h3>
+                            <ul>
+                                <li>Gold & Diamond Jewels</li>
+                                <li>Designer Handbags</li>
+                                <li>Scarves & Wraps</li>
+                                <li>Luxury Watches</li>
+                            </ul>
+                            <a href="#visit" class="btn-link" data-i18n="btn_discover">Discover →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Styling -->
+                <div class="col-card scroll-reveal fade-in-up delay-4">
+                    <div class="col-card-inner">
+                        <div class="col-card-front">
+                            <div class="col-icon"><i class="fa-solid fa-user-pen"></i></div>
+                            <h3 data-i18n="col_styling_title">Personal Styling</h3>
+                            <p data-i18n="col_styling_desc">Bespoke styling sessions tailored to your unique elegance.</p>
+                        </div>
+                        <div class="col-card-back">
+                            <h3 data-i18n="col_styling_title">Personal Styling</h3>
+                            <ul>
+                                <li>1-on-1 Style Consultations</li>
+                                <li>Event Wardrobe Curation</li>
+                                <li>Trousseau Planning</li>
+                                <li>Private Shopping Hours</li>
+                            </ul>
+                            <a href="#visit" class="btn-link" data-i18n="btn_discover">Discover →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="section shop-section" id="shop">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal fade-in-up">
+                <div class="section-eyebrow" data-i18n="eyebrow_shop">Shop Now</div>
+                <h2 class="section-title">
+                    <span data-i18n="shop_title_1">Curated</span>
+                    <span class="gold-text" data-i18n="shop_title_2"> Selection</span>
+                </h2>
+                <p data-i18n="shop_subtitle">A handpicked curation of our finest pieces — add to your cart and our team will prepare your order for in-store or delivery.</p>
+            </div>
+
+            <div class="shop-grid">
+
+                <!-- Product 1 -->
+                <div class="product-card scroll-reveal fade-in-up delay-1">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=700" alt="Evening Gown">
+                        <span class="product-badge">New</span>
+                        <button class="product-wishlist" data-id="p1" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Haute Couture</span>
+                        <span class="product-name">Midnight Velvet Gown</span>
+                        <div class="product-sizes">
+                            <span class="size-chip" data-id="p1">XS</span>
+                            <span class="size-chip selected" data-id="p1">S</span>
+                            <span class="size-chip" data-id="p1">M</span>
+                            <span class="size-chip" data-id="p1">L</span>
+                        </div>
+                        <div class="product-price">48 500 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p1" data-name="Midnight Velvet Gown" data-price="48500" data-img="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card scroll-reveal fade-in-up delay-2">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=700" alt="Designer Abaya">
+                        <button class="product-wishlist" data-id="p2" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Abayas</span>
+                        <span class="product-name">Embroidered Silk Abaya</span>
+                        <div class="product-sizes">
+                            <span class="size-chip selected" data-id="p2">S</span>
+                            <span class="size-chip" data-id="p2">M</span>
+                            <span class="size-chip" data-id="p2">L</span>
+                            <span class="size-chip" data-id="p2">XL</span>
+                        </div>
+                        <div class="product-price">32 000 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p2" data-name="Embroidered Silk Abaya" data-price="32000" data-img="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card scroll-reveal fade-in-up delay-3">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&q=80&w=700" alt="Gold Necklace">
+                        <span class="product-badge">Exclusive</span>
+                        <button class="product-wishlist" data-id="p3" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Fine Jewellery</span>
+                        <span class="product-name">18K Gold Statement Necklace</span>
+                        <div class="product-price"><span class="old-price">95 000 DZD</span>78 000 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p3" data-name="18K Gold Statement Necklace" data-price="78000" data-img="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card scroll-reveal fade-in-up delay-4">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=700" alt="Luxury Perfume">
+                        <button class="product-wishlist" data-id="p4" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Luxury Beauty</span>
+                        <span class="product-name">Oud Royal Eau de Parfum</span>
+                        <div class="product-price">24 500 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p4" data-name="Oud Royal Eau de Parfum" data-price="24500" data-img="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card scroll-reveal fade-in-up delay-1">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&q=80&w=700" alt="Cashmere Coat">
+                        <span class="product-badge">Sale</span>
+                        <button class="product-wishlist" data-id="p5" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Outerwear</span>
+                        <span class="product-name">Camel Cashmere Coat</span>
+                        <div class="product-sizes">
+                            <span class="size-chip" data-id="p5">XS</span>
+                            <span class="size-chip selected" data-id="p5">S</span>
+                            <span class="size-chip" data-id="p5">M</span>
+                        </div>
+                        <div class="product-price"><span class="old-price">62 000 DZD</span>44 000 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p5" data-name="Camel Cashmere Coat" data-price="44000" data-img="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card scroll-reveal fade-in-up delay-2">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=700" alt="Silk Dress">
+                        <button class="product-wishlist" data-id="p6" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ready-to-Wear</span>
+                        <span class="product-name">Ivory Silk Wrap Dress</span>
+                        <div class="product-sizes">
+                            <span class="size-chip selected" data-id="p6">S</span>
+                            <span class="size-chip" data-id="p6">M</span>
+                            <span class="size-chip" data-id="p6">L</span>
+                        </div>
+                        <div class="product-price">29 800 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p6" data-name="Ivory Silk Wrap Dress" data-price="29800" data-img="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card scroll-reveal fade-in-up delay-3">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1515734392279-888d5b5bdb4e?auto=format&fit=crop&q=80&w=700" alt="Designer Handbag">
+                        <span class="product-badge">Limited</span>
+                        <button class="product-wishlist" data-id="p7" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <span class="product-name">Structured Leather Tote</span>
+                        <div class="product-price">56 000 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p7" data-name="Structured Leather Tote" data-price="56000" data-img="https://images.unsplash.com/photo-1515734392279-888d5b5bdb4e?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card scroll-reveal fade-in-up delay-4">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=700" alt="Luxury Scarf">
+                        <button class="product-wishlist" data-id="p8" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <span class="product-name">Hand-Painted Silk Scarf</span>
+                        <div class="product-price">14 200 DZD</div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="p8" data-name="Hand-Painted Silk Scarf" data-price="14200" data-img="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=200">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section class="section lookbook-section" id="lookbook">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal fade-in-up">
+                <div class="section-eyebrow" data-i18n="eyebrow_lookbook">Visual Journey</div>
+                <h2 class="section-title">
+                    <span data-i18n="look_title_1">The</span>
+                    <span class="gold-text" data-i18n="look_title_2"> Lookbook</span>
+                </h2>
+            </div>
+
+            <div class="lookbook-grid">
+                <div class="look-item tall scroll-reveal fade-in-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1515734392279-888d5b5bdb4e?auto=format&fit=crop&q=80&w=700"
+                        alt="Haute Couture">
+                    <div class="look-overlay">
+                        <span data-i18n="look_1">Automne / Hiver</span>
+                    </div>
+                </div>
+                <div class="look-item scroll-reveal fade-in-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&q=80&w=700"
+                        alt="Fashion Detail">
+                    <div class="look-overlay">
+                        <span data-i18n="look_2">Couture Details</span>
+                    </div>
+                </div>
+                <div class="look-item scroll-reveal fade-in-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&q=80&w=700"
+                        alt="Jewellery">
+                    <div class="look-overlay">
+                        <span data-i18n="look_3">Fine Jewellery</span>
+                    </div>
+                </div>
+                <div class="look-item wide scroll-reveal fade-in-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=1200"
+                        alt="Collection">
+                    <div class="look-overlay">
+                        <span data-i18n="look_4">Spring Collection</span>
+                    </div>
+                </div>
+                <div class="look-item scroll-reveal fade-in-up delay-4">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=700"
+                        alt="Beauty">
+                    <div class="look-overlay">
+                        <span data-i18n="look_5">Beauty Ritual</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="testi-wrapper">
+                <div class="testi-header scroll-reveal fade-in-up">
+                    <div class="section-eyebrow" data-i18n="eyebrow_testi">What They Say</div>
+                    <h2 class="section-title">
+                        <span data-i18n="testi_title_1">Client</span>
+                        <span class="gold-text" data-i18n="testi_title_2"> Impressions</span>
+                    </h2>
+                    <div class="rating-display">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span data-i18n="testi_rating">5.0 — Exceptionally Rated</span>
+                    </div>
+                </div>
+
+                <div class="testi-slider" id="testiSlider">
+                    <div class="testi-track" id="testiTrack">
+
+                        <div class="testi-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p data-i18n="testi_1">"Rahma Boutique completely transformed my wardrobe. The curation is so refined — every piece they recommended felt made for me. There is nowhere else like it in Laghouat."</p>
+                            <div class="testi-author">
+                                <div class="avatar">N</div>
+                                <div>
+                                    <strong>Nour A.</strong>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testi-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p data-i18n="testi_2">"The personal styling session was an extraordinary experience. They understood my style instantly and introduced me to pieces I never would have discovered on my own."</p>
+                            <div class="testi-author">
+                                <div class="avatar">S</div>
+                                <div>
+                                    <strong>Samira K.</strong>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testi-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p data-i18n="testi_3">"The fragrance collection alone is worth the visit. Rare oud compositions and prestigious European houses under one exquisite roof. Truly a world-class experience."</p>
+                            <div class="testi-author">
+                                <div class="avatar">L</div>
+                                <div>
+                                    <strong>Lina M.</strong>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="testi-controls">
+                    <button class="testi-btn" id="prevTesti" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="testi-dots" id="testiDots"></div>
+                    <button class="testi-btn" id="nextTesti" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section class="section visit-section" id="visit">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal fade-in-up">
+                <div class="section-eyebrow" data-i18n="eyebrow_visit">Find Us</div>
+                <h2 class="section-title">
+                    <span data-i18n="visit_title_1">Plan Your</span>
+                    <span class="gold-text" data-i18n="visit_title_2"> Visit</span>
+                </h2>
+            </div>
+            <div class="visit-grid scroll-reveal fade-in-up delay-1">
+                <div class="visit-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <strong data-i18n="visit_addr_lbl">Address</strong>
+                            <span data-i18n="visit_addr_val">Centre Commercial, Laghouat<br>03000, Algeria</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <strong data-i18n="visit_hours_lbl">Opening Hours</strong>
+                            <span data-i18n="visit_hours_val">Sunday – Thursday: 10:00 – 22:00<br>Friday: 14:00 – 22:00</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <strong data-i18n="visit_phone_lbl">Reservations</strong>
+                            <a href="tel:+213555000000">+213 555 00 00 00</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <a href="https://wa.me/213555000000" target="_blank" rel="noopener" data-i18n="visit_whatsapp">Message us directly</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-mini">
+                        <h3 data-i18n="form_title">Book a Styling Session</h3>
+                        <form id="bookingForm">
+                            <div class="form-row">
+                                <input type="text" class="glass-input" id="bookName" placeholder="Your Name" data-i18n-placeholder="form_name" required>
+                                <input type="tel" class="glass-input" id="bookPhone" placeholder="Phone Number" data-i18n-placeholder="form_phone" required>
+                            </div>
+                            <select class="glass-input" id="bookService">
+                                <option value="" data-i18n="form_service_lbl">Select a Service</option>
+                                <option value="couture" data-i18n="form_svc_1">Haute Couture Consultation</option>
+                                <option value="beauty" data-i18n="form_svc_2">Beauty & Fragrance</option>
+                                <option value="styling" data-i18n="form_svc_3">Personal Styling Session</option>
+                                <option value="trousseau" data-i18n="form_svc_4">Trousseau Planning</option>
+                            </select>
+                            <textarea class="glass-input" id="bookNote" rows="3" placeholder="Any special requests..." data-i18n-placeholder="form_note"></textarea>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span data-i18n="btn_book">Book Appointment</span>
+                                <i class="fa-solid fa-arrow-right rtl-flip"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51840.38694264661!2d2.8243456!3d33.8001068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12862bc4a7ab999f%3A0xe55d576e88d66e42!2sLaghouat%2C%20Algeria!5e0!3m2!1sen!2s!4v1714501234567!5m2!1sen!2s"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Rahma Boutique Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container footer-top-inner">
+                <div class="footer-brand">
+                    <a href="#home" class="logo footer-logo">
+                        <span class="logo-main">Rahma</span>
+                        <span class="logo-sub">Boutique</span>
+                    </a>
+                    <p class="footer-desc" data-i18n="footer_desc">
+                        Laghouat's most exclusive destination for luxury fashion, beauty, and personal styling. Where every woman becomes her finest self.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/213555000000" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer_nav_title">Explore</h4>
+                    <ul>
+                        <li><a href="#story" data-i18n="nav_story">Our Story</a></li>
+                        <li><a href="#collections" data-i18n="nav_collections">Collections</a></li>
+                        <li><a href="#lookbook" data-i18n="nav_lookbook">Lookbook</a></li>
+                        <li><a href="#visit" data-i18n="nav_visit">Visit Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer_services_title">Services</h4>
+                    <ul>
+                        <li><a href="#collections" data-i18n="col_fashion_title">Haute Couture</a></li>
+                        <li><a href="#collections" data-i18n="col_beauty_title">Luxury Beauty</a></li>
+                        <li><a href="#collections" data-i18n="col_styling_title">Personal Styling</a></li>
+                        <li><a href="#visit" data-i18n="footer_trousseau">Trousseau Planning</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer_contact_title">Contact</h4>
+                    <ul class="footer-contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_addr">Laghouat, Algeria</span></li>
+                        <li><i class="fa-solid fa-phone rtl-flip-icon"></i> <a href="tel:+213555000000">+213 555 00 00 00</a></li>
+                        <li><i class="fa-solid fa-envelope"></i> contact@rahma-boutique.dz</li>
+                        <li><i class="fa-solid fa-clock"></i> <span data-i18n="footer_hours">10:00 – 22:00 Daily</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p data-i18n="footer_copyright">© 2026 Rahma Boutique. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" data-i18n="footer_privacy">Privacy Policy</a>
+                    <span>·</span>
+                    <a href="#" data-i18n="footer_terms">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Cart Drawer -->
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+        <div class="cart-drawer-header">
+            <span class="cart-drawer-title">Your Cart</span>
+            <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="cart-items-list" id="cartItemsList">
+            <div class="cart-empty" id="cartEmpty">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span>Your cart is empty</span>
+                <span style="font-size:0.8rem;color:var(--text-faint);letter-spacing:.08em;">Add items from the shop above</span>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-summary">
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">0 DZD</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Delivery</span>
+                    <span>Free (In-store)</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>Total</span>
+                    <span id="cartTotal">0 DZD</span>
+                </div>
+            </div>
+            <button class="btn-checkout" id="btnCheckout">
+                <i class="fa-solid fa-lock"></i> Proceed to Order
+            </button>
+            <button class="btn-clear-cart" id="btnClearCart">Remove all items</button>
+        </div>
+    </aside>
+
+    <!-- Order Modal -->
+    <div class="order-modal-overlay" id="orderModalOverlay">
+        <div class="order-modal" id="orderModal">
+            <div class="order-modal-header" id="orderModalHeader">
+                <h3>Complete Your Order</h3>
+                <button class="modal-close" id="orderModalClose" aria-label="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="order-modal-body" id="orderModalBody">
+                <form id="orderForm">
+                    <div class="order-form-grid">
+                        <input type="text" class="glass-input" id="orderName" placeholder="Full Name" required>
+                        <input type="tel" class="glass-input" id="orderPhone" placeholder="Phone Number" required>
+                        <input type="text" class="glass-input order-field-full" id="orderAddress" placeholder="Address / District (for delivery)">
+                        <select class="glass-input order-field-full" id="orderDelivery">
+                            <option value="pickup">In-Store Pickup — Free</option>
+                            <option value="delivery">Home Delivery — 500 DZD</option>
+                        </select>
+                        <textarea class="glass-input order-field-full" id="orderNote" rows="2" placeholder="Special requests or notes..."></textarea>
+                    </div>
+                    <div class="order-summary-mini" id="orderSummaryMini">
+                        <h4>Order Summary</h4>
+                        <div class="order-summary-items" id="orderSummaryItems"></div>
+                        <hr class="order-summary-divider">
+                        <div class="order-total-row">
+                            <span>Total</span>
+                            <span id="orderModalTotal">0 DZD</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-place-order">
+                        <i class="fa-solid fa-check"></i> Place Order
+                    </button>
+                </form>
+            </div>
+            <!-- Success State -->
+            <div class="order-success" id="orderSuccess">
+                <div class="order-success-icon">✦</div>
+                <h3>Order Placed!</h3>
+                <p>Thank you! Our team at Rahma Boutique will contact you within 30 minutes to confirm your order.</p>
+                <div class="order-number" id="orderNumber">Order #RHM-000000</div>
+                <button class="btn btn-primary" id="orderSuccessClose" style="margin-top:1rem;">
+                    Continue Shopping &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
